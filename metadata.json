@@ -1,0 +1,6 @@
+{
+  "name": "VeloKart",
+  "description": "Curated multi-category online shopping marketplace for apparel, footwear, electronics, and everyday essentials with instant search, pincode delivery checks, and verified checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
